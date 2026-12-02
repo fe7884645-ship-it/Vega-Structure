@@ -8,7 +8,6 @@ VEGA is a finishing and fit-out company that transforms empty spaces into fully 
 
 ## Instructor
 Eng. Mohamed El-Aswad
-# Vega-Structure
 
 
 ## Team Members
@@ -26,8 +25,8 @@ Eng. Mohamed El-Aswad
 3. **Content Calendar Preparation:** Organizing content and scheduling.
 4. **Content Creation:** Creating social media posts, carousels, and reels.
 5. **Final Content Delivery:** Completing and submitting the final deliverables.
-6. 
-7. ## Roles & Responsibilities
+
+ ## Roles & Responsibilities
 
 - **Fatma Ebrahim (Team Leader):** Responsible for preparing the Content Calendar and coordinating the team. Participated in content creation.
 - **Heba Mohamed:** Responsible for developing the Content Strategy. Participated in content creation.
