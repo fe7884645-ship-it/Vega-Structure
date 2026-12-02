@@ -10,8 +10,6 @@ VEGA is a finishing and fit-out company that transforms empty spaces into fully 
 Eng. Mohamed El-Aswad
 # Vega-Structure
 
-## Project Idea
-VEGA is a finishing and fit-out company that transforms empty spaces into fully completed, ready-to-use projects, handling the process from start to finish (A to Z).
 
 ## Team Members
 1. Fatma Ebrahim
