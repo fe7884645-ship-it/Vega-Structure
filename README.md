@@ -18,11 +18,7 @@ Eng. Mohamed El-Aswad
 4. Soha Osama
 5. Fatma Galal
 
-## Instructor
-Eng. Mohamed El-Aswad
 
-## Project Files
-[https://drive.google.com/drive/folders/1gRQV4cVK_shQV2iW4NADhmFiqs2XONzg?usp=sharing]
 ## Work Plan
 
 1. **Content Strategy Development:** Developing the overall content strategy.
@@ -30,7 +26,8 @@ Eng. Mohamed El-Aswad
 3. **Content Calendar Preparation:** Organizing content and scheduling.
 4. **Content Creation:** Creating social media posts, carousels, and reels.
 5. **Final Content Delivery:** Completing and submitting the final deliverables.
-6. ## Roles & Responsibilities
+6. 
+7. ## Roles & Responsibilities
 
 - **Fatma Ebrahim (Team Leader):** Responsible for preparing the Content Calendar and coordinating the team. Participated in content creation.
 - **Heba Mohamed:** Responsible for developing the Content Strategy. Participated in content creation.
